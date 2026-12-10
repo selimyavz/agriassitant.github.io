@@ -1,0 +1,9 @@
+Tarla sensörlerinden güvenilir kararlar alabilmek için toprak nemi (%), EC (dS/m), pH, NPK (mg/kg) ve toprak sıcaklığı probları bitkinin aktif kök derinliğine uygun şekilde yerleştirilmelidir. Sensör okumaları düzenli aralıklarla saha gözlemleri ve laboratuvar toprak analizleriyle kalibre edilmelidir; kalibrasyonu bozulan problar hatalı sulama ve gübreleme dozlarına yol açar.
+
+Veri kalite kontrolü kapsamında ardışık saatlerde hiç değişmeyen (donmuş) sensör değerleri, fiziksel sınırların dışındaki okumalar (örneğin %0 altı veya %100 üzeri nem) ve ani sıçrama anomalileri otomatik olarak şüpheli işaretlenmelidir. Şüpheli sensör verisi saptandığında kablo bağlantısı, pil gerilimi ve probun toprakla teması yerinde kontrol edilmeden yüksek hacimli sulama başlatılmamalıdır.
+
+Kök bölgesi nem yönetimi, toprak nemini solma noktası (WP) ile tarla kapasitesi (FC) arasındaki güvenli bölgede ve kolay alınabilir su (RAW) sınırları içinde tutmayı hedefler. Nem kritik eşiğin altına düşmeden ve bitki su stresine girmeden yapılan planlı sulamalar hem verimi korur hem de su kullanım randımanını en üst düzeye çıkarır.
+
+İyi drenajlı toprak yönetimi ve azot yıkanmasının önlenmesi sürdürülebilir tarımın temelidir. Tarla kapasitesini aşan sulama veya yoğun yağış öncesi yapılan azotlu gübreleme, nitratın kök bölgesinin altına sızmasına ve taban suyu kirliliğine neden olur; bu nedenle sulama dozu net ihtiyacı aşmamalı ve yağış tahmini mutlaka hesaba katılmalıdır.
+
+Veri odaklı günlük agronomi iş akışı; hava durumu tahmini ile ET0/yağış hesabını, çok saatlik sensör trend analizini (nem düşüş hızı, EC ve pH sapmaları) ve ürün fenolojisine uygun bilgi tabanı önerilerini birleştirir. Kararlar yalnızca anlık tek bir ölçüme değil, trende ve bitkinin içinde bulunduğu gelişim evresine dayanarak verilmelidir.

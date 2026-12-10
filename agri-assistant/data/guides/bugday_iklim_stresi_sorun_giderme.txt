@@ -1,0 +1,9 @@
+Buğdayda başaklanma ve çiçeklenme döneminde hava sıcaklığının 30 °C üzerine çıkması polen kısırlığına, döllenme kaybına ve dane dolum süresinin kısalmasına neden olur. Sıcak rüzgarlarla birleşen ısı stresi bin dane ağırlığını belirgin şekilde düşürür; bu dönemde kök bölgesinde nemin %20 kritik sınırının altına inmemesi için zamanında sulama yapılmalıdır.
+
+Kışlık buğday kardeşlenme evresinde düşük sıcaklıklara görece dayanıklıdır ve hafif donları tolere edebilir. Ancak sapa kalkma ve özellikle başaklanma dönemindeki geç ilkbahar donları (< 0 °C) başak taslağına ve çiçek organlarına doğrudan zarar vererek boş başak oluşumuna yol açar; don riski bulunan gecelerde tarla içi hava hareketini engelleyecek gereksiz uygulamalardan kaçınılmalıdır.
+
+Şiddetli yağış ve kuvvetli rüzgarların bir arada görüldüğü fırtınalı dönemlerde özellikle aşırı azot uygulanmış buğday parsellerinde yatma (lodging) riski çok yüksektir. Yatma gövde kırılmasına, fotosentez kaybına, mantari hastalıkların artmasına ve biçerdöverle hasat kayıplarına neden olur; bu nedenle toplam azot dozu aşılmamalı ve yağış öncesinde üst gübreleme ertelenmelidir.
+
+Buğday tuzluluğa orta-yüksek toleranslı bir tahıldır ve toprak EC değeri yaklaşık 6.0 dS/m düzeyine kadar verimi büyük ölçüde koruyabilir. Buna karşın çimlenme ve çıkış evresinde yüksek tuzluluk tohumun su emişini yavaşlatarak seyrek çıkışa yol açar; EC 4.8 dS/m üzerinde azotlu gübre dozu yarıya indirilmeli, 6.0 dS/m üzerinde ise yıkama sulaması değerlendirilmelidir.
+
+Kurak geçen sezonlarda ve kısıtlı su kaynaklarında buğdayda sulama önceliği başaklanma, çiçeklenme ve erken dane dolumu dönemine verilmelidir. Kardeşlenme dönemindeki orta düzey kuraklık telafi edilebilirken başaklanma dönemindeki su stresi doğrudan verim kaybı yaratır; azotlu gübreler ekimde taban (DAP) ve kardeşlenme sonu/sapa kalkma başında bölünerek uygulanmalıdır.

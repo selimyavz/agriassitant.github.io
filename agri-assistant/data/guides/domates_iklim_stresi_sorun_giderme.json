@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Domates Yüksek Sıcaklık (> 35 °C) Çiçek Dökümü ve Tozlaşma Stresi",
+    "text": "Domateste gündüz sıcaklığının 35 °C üzerine çıkması polen canlılığını ve dişicik tepesi alıcılığını hızla bozar; döllenme gerçekleşemediği için çiçek dökümü artar ve meyve tutumu düşer. Sıcak dalgası dönemlerinde sulama sabah erken saatlere alınmalı, toprak nemi %30-40 aralığında kesintisiz korunmalı ve açık alanda rüzgar/gölgeleme yönetimiyle bitki taç sıcaklığı düşürülmelidir."
+  },
+  {
+    "title": "Domates Düşük Gece Sıcaklığı (< 10 °C) ve Polen Canlılığı Kaybı",
+    "text": "Domates çiçeklenme döneminde gece sıcaklığının 10 °C'nin altına düşmesi polen tüpü gelişimini yavaşlatır ve şekilsiz (kedi yüzü) veya çekirdeksiz küçük meyve oluşumuna neden olur. İdeal gece sıcaklığı 14-18 °C'dir. Soğuk gecelerde geç akşam sulamasından kaçınılmalı, seralarda havalandırma erken kapatılarak ısı korunumu sağlanmalıdır."
+  },
+  {
+    "title": "Domates Don Riski ve Soğuk Zararı Önlemleri",
+    "text": "Domates dona karşı son derece hassastır; hava sıcaklığının 2 °C ve altına düşme tahmini fide ve çiçeklenme evresinde ciddi doku hasarı riski taşır. Don beklentisi öncesinde genç fidelere alçak tünel veya örtü çekilmeli, toprak yüzeyi hafif nemli tutularak gündüz depolanan ısının gece yavaş salınması desteklenmelidir."
+  },
+  {
+    "title": "Domateste Çiçek Ucu Çürüklüğü (Kalsiyum ve Nem Dengesizliği)",
+    "text": "Domateste meyvenin alt ucunda koyu kahverengi-siyah çöküntü şeklinde görülen çiçek ucu çürüklüğü, kalsiyumun (Ca) meyveye yeterince taşınamamasından kaynaklanır. Toprakta kalsiyum bulunsa bile düzensiz sulama, kurak-ıslak dalgalanmalar veya aşırı azotlu gübreleme kalsiyum alımını engeller. Önlemek için domateste damla sulama düzenli aralıklarla yapılmalı, toprak nemi RAW sınırının altına düşürülmemelidir."
+  },
+  {
+    "title": "Domateste Meyve Çatlaması ve Hasat Öncesi Sulama Yönetimi",
+    "text": "Domateste uzun süreli su stresinin ardından aniden yoğun sulama yapılması veya sağanak yağış meyve etinin kabuktan daha hızlı genişlemesine yol açarak radyal veya dairesel meyve çatlamalarına neden olur. Özellikle olgunlaşma ve hasat evresinde toprak nemi %24-32 aralığında kademeli tutulmalı, hasattan hemen önce yüksek hacimli sulamadan kaçınılmalıdır."
+  },
+  {
+    "title": "Domates Tuzluluk Stresi (EC > 2.5 dS/m) ve Tuzlu Suda Fertigasyon",
+    "text": "Domates için toprak EC üst sınırı 2.5 dS/m'dir; EC 2.0 dS/m seviyesini aştığında fertigasyon dozları yarıya indirilmeli, 2.5 dS/m ve üzerinde gübreleme durdurularak yıkama sulaması planlanmalıdır. Yüksek EC altında potasyum ve kalsiyum alımı sodyum rekabetiyle azalacağından su kalitesi izlenmeli ve damlatıcı çıkışlarında tuz birikimi önlenmelidir."
+  }
+]

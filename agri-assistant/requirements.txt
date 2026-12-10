@@ -1,0 +1,25 @@
+# FAZ 1
+requests>=2.31
+python-dotenv>=1.0
+pytest>=8.0
+
+# FAZ 2 - RAG (LangChain + ChromaDB)
+langchain-core>=0.3
+langchain-text-splitters>=0.3
+langchain-chroma>=0.1.4
+chromadb>=0.5
+pypdf>=4.0
+
+# FAZ 2 - İsteğe bağlı: anlamsal çok dilli embedding (RAG_EMBEDDINGS=huggingface)
+# İlk çalıştırmada model indirir (~470 MB). Kurulmazsa çevrimdışı HashEmbeddings kullanılır.
+# langchain-huggingface>=0.1
+# sentence-transformers>=3.0
+
+# FAZ 3 - Ajanlar (pydantic, langchain-core ile gelir)
+pydantic>=2.5
+# İsteğe bağlı LLM sağlayıcısı (kurulmazsa / anahtar yoksa ajanlar kural tabanlı çalışır):
+# langchain-google-genai>=2.0      # GOOGLE_API_KEY
+# langchain-openai>=0.2            # OPENAI_API_KEY
+
+# FAZ 5 - Kullanıcı Arayüzü
+streamlit>=1.38

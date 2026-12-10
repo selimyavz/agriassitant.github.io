@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Toprak EC Ölçümü ve Tuzluluk Sınıfları",
+    "text": "Toprak elektriksel iletkenliği (EC, dS/m) kök bölgesindeki çözünmüş toplam tuz yoğunluğunu gösterir. EC arttıkça toprağın ozmotik basıncı yükselir ve köklerin su alımı zorlaşır (fizyolojik kuraklık). Domates tuzluluğa orta hassas olup toprak EC sınırı 2.5 dS/m'dir; bu değerin üzerinde verim ve meyve iriliği düşer. Buğday ise tuza daha toleranslıdır ve yaklaşık 6.0 dS/m düzeyine kadar dayanabilir; ancak yüksek EC çimlenme oranını azaltır."
+  },
+  {
+    "title": "Fertigasyon Durdurma ve Doz Azaltma Eşikleri",
+    "text": "Kimyasal gübrelerin tamamı toprak çözeltisinin tuzluluğunu artırır. Bu nedenle toprak EC değeri ürünün maksimum tolerans sınırının %80'ine ulaştığında (örneğin domateste >= 2.0 dS/m, buğdayda >= 4.8 dS/m) gübre dozu %50 azaltılmalıdır. EC değeri ürün tolerans sınırına eşit veya üzerine çıktığında (EC >= ec_max) fertigasyon ve üst gübreleme tamamen durdurulmalı, yalnızca tuzsuz temiz su ile yönetim yapılmalıdır."
+  },
+  {
+    "title": "Yıkama Sulaması (Leaching Fraction) Uygulaması",
+    "text": "Kök bölgesinde biriken fazla tuzların alt toprak katmanlarına taşınması için kontrollü yıkama sulaması yapılır. Yıkama suyu miktarı sulama suyunun EC değerine, mevcut toprak EC düzeyine ve bitkinin tolerans eşiğine bağlıdır. İyi drenajlı topraklarda tarla kapasitesinin üzerinde planlı ve temiz suyla yapılan uygulama tuz konsantrasyonunu düşürür; drenajı zayıf ağır killi topraklarda ise yıkama öncesi yüzey veya dip drenaj kontrol edilmelidir."
+  },
+  {
+    "title": "Düşük Toprak pH (< 6.0) Etkileri ve Yönetimi",
+    "text": "Toprak pH değeri 6.0'nın altına düştüğünde asidik ortam oluşur; fosfor demir ve alüminyum bileşikleriyle bağlanarak bitki tarafından alınamaz hale gelir. Ayrıca kalsiyum ve magnezyum noksanlığı sıklaşır, yararlı toprak mikroorganizmalarının faaliyeti yavaşlar. Asidik topraklarda tarım kireci veya dolomit uygulaması değerlendirilmeli, fertigasyonda asitleştirici gübreler yerine nötr veya bazik etkili kaynaklar seçilmelidir."
+  },
+  {
+    "title": "Yüksek Toprak pH (> 6.8 / > 7.5) ve Mikro Element Eksikliği",
+    "text": "Kireçli ve alkali topraklarda (domateste pH > 6.8, buğdayda pH > 7.5) fosfor kalsiyumla birleşerek çözünmez bileşikler oluşturur. Bunun yanında demir (Fe), çinko (Zn) ve mangan (Mn) gibi mikro elementlerin yarayışlılığı hızla düşer; genç yapraklarda damar arası sararma (kloroz) görülür. Bu koşullarda yapraktan şelatlı mikro element (Fe-EDDHA, Zn-EDTA) takviyesi ve kök bölgesinde lokal pH düşürücü uygulamalar önerilir."
+  },
+  {
+    "title": "Yüksek pH Topraklarda Asidik Azot Kaynağı Seçimi",
+    "text": "Toprak pH'ı yüksek olduğunda azot kaynağı olarak üre (46-0-0) yerine fizyolojik asidik reaksiyona sahip Amonyum Sülfat (21-0-0) tercih edilmelidir. Amonyum iyonlarının köklerce alımı ve nitrifikasyonu kök çevresinde hidrojen iyonu salınımı sağlayarak rizosfer pH'ını lokal olarak düşürür, fosfor ve mikro element alımını destekler. Ayrıca ürenin yüksek pH'lı yüzeyde amonyak gazı şeklinde uçma kaybı riski de bu sayede önlenmiş olur."
+  }
+]
